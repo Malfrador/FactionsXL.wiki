@@ -1,6 +1,6 @@
 
 **Diese Seite listet Features auf, die in diesem Branch von FXL zumindest teilweise implementiert sind. Sie soll als Changelog-Basis für das Update dienen.**
-`In Code-Tag aufgeführte Elemente sind noch nicht implementiert.`
+`In Code-Tag aufgeführte Elemente sind noch nicht komplett funktionsfähig.`
 
 ### Fraktionen:
 * **Ausbreitung:** Ein Wert, der sich unter anderem aus der Größe aller Regionen einer Fraktion zusammensetzt. Erhöht verschiedene Kosten wie Claim, Einfluss-Erneuerung, Core-Erstellung und mehr. Ein Ausbreitungs-Wert, der zu weit über der eigenen Power liegt, reduziert die Stabilität. Dies soll der übermäßigen flächenmäßigen Ausbreitung auf der Map vorbeugen. `Mehr Mitglieder -> Weniger Mali.`

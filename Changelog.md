@@ -12,6 +12,7 @@
 
 ###  Krieg:
 * **Casus Belli:** Ein Casus Belli (CB) ist ein Kriegsgrund. Aktuell sind vier mögliche Gründe implementiert: Raid (Überfall), Conquest (Eroberung), Liberation (Unabhängigkeit) und Resubjagation (Unterwerfung eines ehemaligen Vassalen).
+* **Kriegsbeginn:** Ein Krieg wird mit /f war [Fraktion] begonnen. Es kann ein CB ausgewählt werden und Verbündete herbeigerufen. Der Krieg beginnt mit einem Waffenstillstand von 24 Stunden. Währenddessen können Forderungen gestellt (und erfüllt) werden.
 * **Region besetzen:** Eine Region kann besetzt werden (/f occupy), wenn der Einfluss ihres eigentlichen Besitzers unter einen bestimmten Wert gefallen ist. Einfluss wird reduziert, in dem Mitglieder der Besitzer-Fraktion in der Region getötet werden. Der Besitzer wiederum kann Einfluss gewinnen, in dem er Eindringlinge tötet. Einfluss wird pro Region gezählt, unterscheidet sich also von der Power-Mechanik. Der Preis, eine Region zu besetzen hängt davon ab, wieviel Einfluss noch verbleibt und ob es eine Core-Region ist (Preis x 2).
 * **/f peace:** Öffnet das Fenster für Friedensverhandlungen mit den Kriegsgegnern. Ermöglicht es, Forderungen zu stellen.
 * Wenn man im Krieg getötet wird, spawnt man nun am /f home statt am Home. 

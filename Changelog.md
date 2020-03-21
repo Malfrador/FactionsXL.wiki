@@ -2,7 +2,7 @@
 **Diese Seite listet bereits implementierte, zu 95% funktionale Features auf. Sie soll bei einem Release des Updates als Changelog-Basis dienen.**
 
 ### Fraktionen:
-* **Ausbreitung:** Ein Wert, der sich unter anderem aus der Größe aller Regionen einer Fraktion zusammensetzt. Erhöht verschiedene Kosten wie Claim, Einfluss-Erneuerung, Core-Erstellung und mehr. Ein Ausbreitungs-Wert, der zu weit über der eigenen Power liegt, reduziert die Stabilität. Dies soll der übermäßigen flächenmäßigen Ausbreitung auf der Map vorbeugen
+* **Ausbreitung:** Ein Wert, der sich unter anderem aus der Größe aller Regionen einer Fraktion zusammensetzt. Erhöht verschiedene Kosten wie Claim, Einfluss-Erneuerung, Core-Erstellung und mehr. Ein Ausbreitungs-Wert, der zu weit über der eigenen Power liegt, reduziert die Stabilität. Dies soll der übermäßigen flächenmäßigen Ausbreitung auf der Map vorbeugen. Todo: Mehr Mitglieder -> Weniger Mali.
 * Reichtum (Wealth) zählt nun temporär nicht mehr zur Stabilität, da das Wirtschaftssystem aktuell fehlt.
 * Stabilität ist nun relevant für Kriege
 

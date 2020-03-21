@@ -1,3 +1,6 @@
+
+**Diese Seite listet bereits implementierte, zu 95% funktionale Features auf. Sie soll bei einem Release des Updates als Changelog-Basis dienen.**
+
 ### Fraktionen:
 * **Ausbreitung:** Zeigt die Größe aller Regionen einer Fraktion angibt. Erhöht verschiedene Kosten wie Claim, Einfluss-Erneuerung, Core-Erstellung und mehr. Ein Ausbreitungs-Wert, der zu weit über der eigenen Power liegt, reduziert die Stabilität
 * Reichtum (Wealth) zählt nun temporär nicht mehr zur Stabilität, da das Wirtschaftssystem aktuell fehlt.

@@ -8,7 +8,7 @@
 * **Claim-Decay:** Claims laufen nach einer gewissen Zeit ab und verschwinden.
 * **Cores:** Ein Core ist eine besondere Region, sozusagen das Kerngebiet einer Fraktion. Ein Core wird mittels _Coring_ über Zeit erstellt. Das Erstellen wird mittels /f core gestartet.
 * **Coring:** Ein Prozess, der mehrere Tage dauert. Bei erfolgreichem Abschluss wird die Region zum Kerngebiet (Core) der Fraktion. Wird pausiert, wenn sich die Fraktion im Krieg befindet.
-* **Einfluss:** Einfluss ist eine neue Mechanik, die die Kontrolle des Besitzers über eine Region angibt. Core-Regionen starten mit 100 Einfluss, einfache Claims mit 50. Fällt der Einfluss des Besitzers unter einen bestimmten Wert, kann die Region im Krieg besetzt werden. 
+* **Einfluss:** Einfluss ist eine neue Mechanik, die die Kontrolle des Besitzers über eine Region angibt. Core-Regionen haben maximal 100 Einfluss, einfache Claims 50. Fällt der Einfluss des Besitzers unter einen bestimmten Wert, kann die Region im Krieg besetzt werden. 
 
 ###  Krieg:
 * **Region besetzen:** Eine Region kann besetzt werden (/f occupy), wenn der Einfluss ihres eigentlichen Besitzers unter einen bestimmten Wert gefallen ist. Einfluss wird reduziert, in dem Mitglieder der Besitzer-Fraktion in der Region getötet werden. Der Besitzer wiederum kann Einfluss gewinnen, in dem er Eindringlinge tötet. Einfluss wird pro Region gezählt, unterscheidet sich also von der Power-Mechanik.

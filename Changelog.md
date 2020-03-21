@@ -13,7 +13,7 @@
 ###  Krieg:
 * **Region besetzen:** Eine Region kann besetzt werden (/f occupy), wenn der Einfluss ihres eigentlichen Besitzers unter einen bestimmten Wert gefallen ist. Einfluss wird reduziert, in dem Mitglieder der Besitzer-Fraktion in der Region getötet werden. Der Besitzer wiederum kann Einfluss gewinnen, in dem er Eindringlinge tötet. Einfluss wird pro Region gezählt, unterscheidet sich also von der Power-Mechanik.
 * **/f peace:** Öffnet das Fenster für Friedensverhandlungen mit den Kriegsgegnern. Ermöglicht es, Forderungen zu stellen.
-* **Forderungen:** Heronen, Items oder Regionen.
+* Wenn man im Krieg getötet wird, spawnt man nun am /f home statt am Home. 
 
 ### Befehle:
 * **/f togglepublic:** Schaltet den globalen Chat an/aus. Fraktions, Lokal & Allianzchat werden weiterhin empfangen.

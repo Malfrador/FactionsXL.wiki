@@ -1,5 +1,5 @@
 
-**Diese Seite listet bereits implementierte, zu 95% funktionale Features auf. Sie soll bei einem Release des Updates als Changelog-Basis dienen.**
+**Diese Seite listet Features auf, die in diesem Branch von FXL zumindest teilweise implementiert sind. Sie soll als Changelog-Basis für das Update dienen.**
 `In Code-Tag aufgeführte Elemente sind noch nicht implementiert.`
 
 ### Fraktionen:

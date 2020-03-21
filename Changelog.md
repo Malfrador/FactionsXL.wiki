@@ -21,6 +21,7 @@
 * Wenn man im Krieg getötet wird, spawnt man nun am /f home statt am Home. 
 
 ### Befehle:
+* **/f claim:** Ermöglicht nun das claimen von  Regionen, die direkt an die eigenen angrenzen, auch wenn diese bereits einen Besitzer haben. 
 * **/f togglepublic:** Schaltet den globalen Chat an/aus. Fraktions, Lokal & Allianzchat werden weiterhin empfangen.
 * **/f who:** Zeigt nun Ausbreitung an.
 * **/f influence:** Ermöglicht das wiederherstellen von Einfluss, wenn man sich im Frieden befindet. Temporär gegen Heronen aus der Fraktionskasse.

@@ -12,7 +12,7 @@ In Klammern ( ) aufgeführte Elemente sind noch nicht implementiert.
 
 ### Regionen:
 * **/f claim:** Erzeugt nun einen richtigen Claim. Ein Claim ist ein _Anspruch_ auf ein Gebiet. Claims können auch auf feindliches Gebiet gesetzt werden, wenn dieses direkt an eigenes Gebiet angrenzt. Wenn das Gebiet niemandem gehört, geht es direkt in euren Besitz über.
-* **Claim-Decay:** Claims laufen nach einer gewissen Zeit ab und verschwinden. Claims verschwinden nicht, wenn man mit der Besitzer-Fraktion im Krieg ist.
+* **Claim-Decay:** Claims (nicht Besitz des Gebiets!) laufen nach einer gewissen Zeit ab und verschwinden. Claims verschwinden nicht, wenn man mit der Besitzer-Fraktion im Krieg ist.
 * **Cores:** Ein Core ist eine besondere Region, sozusagen das Kerngebiet einer Fraktion. Ein Core wird mittels _Coring_ über Zeit erstellt. Das Erstellen wird mittels /f core gestartet.
 * **Coring:** Ein Prozess, der mehrere Tage dauert. Bei erfolgreichem Abschluss wird die Region zum Kerngebiet (Core) der Fraktion. Wird pausiert, wenn sich die Fraktion im Krieg befindet.
 * **Einfluss:** Einfluss ist eine neue Mechanik, die die Kontrolle des Besitzers über eine Region angibt. Core-Regionen haben maximal 100 Einfluss, einfache Claims 50. Fällt der Einfluss des Besitzers unter einen bestimmten Wert, kann die Region im Krieg besetzt werden. (Eine hohe Stabilität erhöht langsam den Einfluss bis zum Maximum).

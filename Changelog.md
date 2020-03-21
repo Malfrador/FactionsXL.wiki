@@ -11,7 +11,7 @@
 * **Einfluss:** Einfluss ist eine neue Mechanik, die die Kontrolle des Besitzers über eine Region angibt. Core-Regionen haben maximal 100 Einfluss, einfache Claims 50. Fällt der Einfluss des Besitzers unter einen bestimmten Wert, kann die Region im Krieg besetzt werden. 
 
 ###  Krieg:
-* **Region besetzen:** Eine Region kann besetzt werden (/f occupy), wenn der Einfluss ihres eigentlichen Besitzers unter einen bestimmten Wert gefallen ist. Einfluss wird reduziert, in dem Mitglieder der Besitzer-Fraktion in der Region getötet werden. Der Besitzer wiederum kann Einfluss gewinnen, in dem er Eindringlinge tötet. Einfluss wird pro Region gezählt, unterscheidet sich also von der Power-Mechanik.
+* **Region besetzen:** Eine Region kann besetzt werden (/f occupy), wenn der Einfluss ihres eigentlichen Besitzers unter einen bestimmten Wert gefallen ist. Einfluss wird reduziert, in dem Mitglieder der Besitzer-Fraktion in der Region getötet werden. Der Besitzer wiederum kann Einfluss gewinnen, in dem er Eindringlinge tötet. Einfluss wird pro Region gezählt, unterscheidet sich also von der Power-Mechanik. Der Preis, eine Region zu besetzen hängt davon ab, wieviel Einfluss noch verbleibt und ob es eine Core-Region ist (Preis x 2).
 * **/f peace:** Öffnet das Fenster für Friedensverhandlungen mit den Kriegsgegnern. Ermöglicht es, Forderungen zu stellen.
 * Wenn man im Krieg getötet wird, spawnt man nun am /f home statt am Home. 
 

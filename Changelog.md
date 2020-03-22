@@ -15,7 +15,7 @@
 * **Claim-Decay:** Claims (nicht Besitz des Gebiets!) laufen nach einer gewissen Zeit ab und verschwinden. Claims verschwinden nicht, wenn man mit der Besitzer-Fraktion im Krieg ist.
 * **Cores:** Ein Core ist eine besondere Region, sozusagen das Kerngebiet einer Fraktion. Ein Core wird mittels _Coring_ über Zeit erstellt. Das Erstellen wird mittels /f core gestartet.
 * **Coring:** Ein Prozess, der mehrere Tage dauert. Bei erfolgreichem Abschluss wird die Region zum Kerngebiet (Core) der Fraktion. Wird pausiert, wenn sich die Fraktion im Krieg befindet.
-* **Einfluss:** Einfluss ist eine neue Mechanik, die die Kontrolle des Besitzers über eine Region angibt. Core-Regionen haben maximal 100 Einfluss, einfache Claims 50. Fällt der Einfluss des Besitzers unter einen bestimmten Wert, kann die Region im Krieg besetzt werden. `Eine hohe Stabilität erhöht langsam den Einfluss bis zum Maximum.`
+* **Einfluss:** Einfluss ist eine neue Mechanik, die die Kontrolle des Besitzers über eine Region angibt. Core-Regionen haben maximal 100 Einfluss, einfache Claims 50. Fällt der Einfluss des Besitzers unter einen bestimmten Wert, kann die Region im Krieg besetzt werden. Eine hohe Stabilität erhöht langsam den Einfluss bis zum Maximum.
 
 ###  Krieg:
 * **Casus Belli:** Ein Casus Belli (CB) ist ein Kriegsgrund. Aktuell sind vier mögliche Gründe implementiert: Raid (Überfall), Conquest (Eroberung), Liberation (Unabhängigkeit) und Resubjagation (Unterwerfung eines ehemaligen Vassalen).

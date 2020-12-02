@@ -4,12 +4,9 @@
 
 [Materials (for required blocks)](https://papermc.io/javadocs/paper/1.16/org/bukkit/Material.html)
 ```yaml
-# Only buildable in core regions?
-coreRequired: false
-# Only buildable in the capital region?
-capitalRequired: false
-# Faction buildings are special buildings that provide buffs for the entire faction
-isFactionBuilding: false
+#
+# GENERAL
+#
 # The name of the building. You can use color codes and spaces (& ...) here
 name: Building-Name
 # The description of the building. Shown in the /f build menu ingame
@@ -19,6 +16,28 @@ description:
  - You can add as many lines as you want
 # The size of the building. The building box is moved upwards by (size / 2), to prevent the building from being sunken into the ground
 size: 10
+# Faction buildings are special buildings that provide buffs for the entire faction
+isFactionBuilding: false
+
+#
+# REQUIREMENTS 
+# 
+# Only buildable in core regions?
+coreRequired: false
+# Only buildable in the capital region?
+capitalRequired: false
+# A list of PopulationLevel: amount, required to unlock this building.
+requiredPopulation:
+  CITIZEN: 500
+  PEASANT: 755
+# A list of buildings that are required to be able to unlock this building. Uses the building's "name:" value.
+requiredBuildings:
+  - Building1
+  - Building2
+# A list of Resource: amount, required to unlock the building. The resources are removed from the /f storage when the building is unlocked.
+unlockCost:
+  APPLE: 200
+  CHICKEN: 20
 # The blocks required for the building to be finished. Material: Amount
 requiredBlocks:
   COBBLESTONE: 10
@@ -27,9 +46,11 @@ requiredBlocks:
   DARK_OAK_LOG: 50
   GOLD_BLOCK: 10
 
+#
+# EFFECTS
+# 
 # A list of effects that the owning faction gets when the building is finished
 effects:
-  # The internal name of the effect. Is not displayed anywhere, can be anything. Numbers are fine as well.
   test:
     # If the modifiers below should only apply to the region the building is situated in or the entire faction.
     regionEffect: true

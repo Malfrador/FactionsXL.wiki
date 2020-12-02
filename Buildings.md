@@ -27,6 +27,10 @@ effects:
   test:
     # If the modifiers below should only apply to the region the building is situated in or the entire faction.
     regionEffect: true
+    # The name of the effect. Gets displayed ingame. Effects with the exact same name will be combined.
+    # e.g. if you have two buildings that each give the effect "Increased Tax Revenue" to the faction and both have a value of "+20%".
+    # the ingame display will show "Increased Tax Revenue +40%".
+    displayName: Best Buff!
     # Should the effect expire? Usually not used for effects from buildings. 0 -> no expiration
     expiration: 0
     # A modifier for the maximum members of the faction. 1.0 -> 100%. Currently useless, as there is no member limit. Ignores regionEffect

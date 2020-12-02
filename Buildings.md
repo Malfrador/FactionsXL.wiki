@@ -44,6 +44,7 @@ requiredBuildings:
   - Building2
 # A list of Resource: amount, required to unlock the building. The resources are removed 
 # from the /f storage when the building is unlocked.
+# FXL-Resources, NOT Minecraft blocks!
 unlockCost:
   APPLE: 200
   CHICKEN: 20

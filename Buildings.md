@@ -1,3 +1,4 @@
+**Config location: /plugins/FactionsXL/buildings/Building-Name.yml**
 
 [Resources](https://github.com/Malfrador/FactionsXL/blob/master/src/main/java/de/erethon/factionsxl/economy/Resource.java)
 

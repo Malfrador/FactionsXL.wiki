@@ -25,6 +25,7 @@ requiredBlocks:
   OAK_LOG: 10
   DARK_OAK_LOG: 50
   GOLD_BLOCK: 10
+
 # A list of effects that the owning faction gets when the building is finished
 effects:
   # The internal name of the effect. Is not displayed anywhere, can be anything. Numbers are fine as well.

@@ -23,6 +23,7 @@ requiredBlocks:
   GOLD_BLOCK: 10
 # A list of effects that the owning faction gets when the building is finished
 effects:
+  # The internal name of the effect. Is not displayed anywhere, can be anything. Numbers are fine as well.
   test:
     # If the modifiers below should only apply to the region the building is situated in or the entire faction.
     regionEffect: true

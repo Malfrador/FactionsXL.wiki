@@ -14,7 +14,8 @@ description:
  - Line 1 of the lore
  - Line 2
  - You can add as many lines as you want
-# The size of the building. The building box is moved upwards by (size / 2), to prevent the building from being sunken into the ground
+# The size of the building. The building box is moved upwards by (size / 2), to prevent the building 
+# from being sunken into the ground
 size: 10
 # Faction buildings are special buildings that provide buffs for the entire faction
 isFactionBuilding: false
@@ -34,7 +35,8 @@ requiredPopulation:
 requiredBuildings:
   - Building1
   - Building2
-# A list of Resource: amount, required to unlock the building. The resources are removed from the /f storage when the building is unlocked.
+# A list of Resource: amount, required to unlock the building. The resources are removed 
+# from the /f storage when the building is unlocked.
 unlockCost:
   APPLE: 200
   CHICKEN: 20
@@ -55,16 +57,16 @@ effects:
     # If the modifiers below should only apply to the region the building is situated in or the entire faction.
     regionEffect: true
     # The name of the effect. Gets displayed ingame. Effects with the exact same name will be combined.
-    # e.g. if you have two buildings that each give the effect "Increased Tax Revenue" to the faction and both have a value of "+20%".
-    # the ingame display will show "Increased Tax Revenue +40%".
+    # e.g. if you have two buildings that each give the effect "Increased Tax Revenue" to the faction 
+    # and both have a value of "+20%" the ingame display will show "Increased Tax Revenue +40%".
     displayName: Best Buff!
     # Should the effect expire? Usually not used for effects from buildings. 0 -> no expiration
     expiration: 0
-    # A modifier for the maximum members of the faction. 1.0 -> 100%. Currently useless, as there is no member limit. Ignores regionEffect
+    # A modifier for the maximum members of the faction. 1.0 -> 100%. Currently useless, as there is no member limit.
     member: 1.0
     # If finishing this building should give any prestige. Ignores regionEffect
     prestige: 0
-    # A modifier for the maximum amount of regions a faction can have before it looses stability. Ignores regionEffect
+    # A modifier for the maximum amount of regions a faction can have before it looses stability. 
     regions: 1.0
     # A modifier for the manpower of the faction or region.
     manpower: 1.0

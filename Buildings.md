@@ -3,6 +3,13 @@
 [Resources](https://github.com/Malfrador/FactionsXL/blob/master/src/main/java/de/erethon/factionsxl/economy/Resource.java)
 
 [Materials (for required blocks)](https://papermc.io/javadocs/paper/1.16/org/bukkit/Material.html)
+
+Population-Levels:
+* BEGGAR
+* PEASANT
+* CITIZEN
+* PATRICIAN
+* NOBLEMEN
 ```yaml
 #
 # GENERAL

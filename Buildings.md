@@ -61,6 +61,7 @@ requiredBlocks:
 # 
 # A list of effects that the owning faction gets when the building is finished
 effects:
+  # Name of the effect. Can be anything. A single building can have multiple effects!
   test:
     # If the modifiers below should only apply to the region the building is situated in or the entire faction.
     regionEffect: true
